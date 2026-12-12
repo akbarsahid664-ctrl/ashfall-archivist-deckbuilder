@@ -1,12 +1,11 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Ashfall Archivist hand-in program (Node 22, standard library only).
+// The game itself is the game/ folder beside this file: plain static
+// files a desktop browser loads offline — index.html, one stylesheet and
+// ES modules, no library, no assets, no network request. This program
+// copies game/ and screenshots/ to /output and writes /output/dossier.json,
+// the summary the judge reads, with the vendored make.fun library.
+// Screenshots are real browser renders of posed scenes:
+//   ?shot=cover | map | reward | victory & seed=7
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
